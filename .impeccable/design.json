@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T05:27:26Z",
+  "title": "Design System: Fadhlil Naufal Mahardian Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#16191f",
+        "tonalRamp": [
+          "oklch(15% 0.006 264)",
+          "oklch(27% 0.010 264)",
+          "oklch(38% 0.013 264)",
+          "oklch(50% 0.013 264)",
+          "oklch(61% 0.011 264)",
+          "oklch(73% 0.008 264)",
+          "oklch(84% 0.005 264)",
+          "oklch(95% 0.002 264)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft Slate",
+        "canonical": "#535966",
+        "tonalRamp": [
+          "oklch(15% 0.011 266)",
+          "oklch(27% 0.018 266)",
+          "oklch(38% 0.022 266)",
+          "oklch(50% 0.022 266)",
+          "oklch(61% 0.020 266)",
+          "oklch(73% 0.015 266)",
+          "oklch(84% 0.009 266)",
+          "oklch(95% 0.003 266)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d9dde4",
+        "tonalRamp": [
+          "oklch(15% 0.005 262)",
+          "oklch(27% 0.008 262)",
+          "oklch(38% 0.010 262)",
+          "oklch(50% 0.010 262)",
+          "oklch(61% 0.009 262)",
+          "oklch(73% 0.007 262)",
+          "oklch(84% 0.004 262)",
+          "oklch(95% 0.002 262)"
+        ]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Control Line",
+        "canonical": "#858d9b",
+        "tonalRamp": [
+          "oklch(15% 0.009 261)",
+          "oklch(27% 0.015 261)",
+          "oklch(38% 0.019 261)",
+          "oklch(50% 0.019 261)",
+          "oklch(61% 0.017 261)",
+          "oklch(73% 0.012 261)",
+          "oklch(84% 0.008 261)",
+          "oklch(95% 0.003 261)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Portrait Field",
+        "canonical": "#dde3eb",
+        "tonalRamp": [
+          "oklch(15% 0.006 256)",
+          "oklch(27% 0.010 256)",
+          "oklch(38% 0.013 256)",
+          "oklch(50% 0.013 256)",
+          "oklch(61% 0.011 256)",
+          "oklch(73% 0.008 256)",
+          "oklch(84% 0.005 256)",
+          "oklch(95% 0.002 256)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#f3f5f8",
+        "tonalRamp": [
+          "oklch(15% 0.002 258)",
+          "oklch(27% 0.004 258)",
+          "oklch(38% 0.005 258)",
+          "oklch(50% 0.005 258)",
+          "oklch(61% 0.004 258)",
+          "oklch(73% 0.003 258)",
+          "oklch(84% 0.002 258)",
+          "oklch(95% 0.001 258)"
+        ]
+      },
+      "maroon": {
+        "role": "primary",
+        "displayName": "Blazer Maroon",
+        "canonical": "#7c1f2b",
+        "tonalRamp": [
+          "oklch(15% 0.063 18)",
+          "oklch(27% 0.101 18)",
+          "oklch(38% 0.127 18)",
+          "oklch(50% 0.127 18)",
+          "oklch(61% 0.114 18)",
+          "oklch(73% 0.082 18)",
+          "oklch(84% 0.051 18)",
+          "oklch(95% 0.019 18)"
+        ]
+      },
+      "maroon-deep": {
+        "role": "primary",
+        "displayName": "Pressed Maroon",
+        "canonical": "#5f1520",
+        "tonalRamp": [
+          "oklch(15% 0.053 17)",
+          "oklch(27% 0.084 17)",
+          "oklch(38% 0.105 17)",
+          "oklch(50% 0.105 17)",
+          "oklch(61% 0.095 17)",
+          "oklch(73% 0.069 17)",
+          "oklch(84% 0.042 17)",
+          "oklch(95% 0.016 17)"
+        ]
+      },
+      "on-maroon": {
+        "role": "neutral",
+        "displayName": "On Maroon",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "on-maroon-soft": {
+        "role": "neutral",
+        "displayName": "Blush",
+        "canonical": "#f0d3d6",
+        "tonalRamp": [
+          "oklch(15% 0.016 11)",
+          "oklch(27% 0.026 11)",
+          "oklch(38% 0.033 11)",
+          "oklch(50% 0.033 11)",
+          "oklch(61% 0.029 11)",
+          "oklch(73% 0.021 11)",
+          "oklch(84% 0.013 11)",
+          "oklch(95% 0.005 11)"
+        ]
+      },
+      "data-blue": {
+        "role": "data",
+        "displayName": "Survey Blue",
+        "canonical": "#2c6a94",
+        "tonalRamp": [
+          "oklch(15% 0.046 242)",
+          "oklch(27% 0.074 242)",
+          "oklch(38% 0.092 242)",
+          "oklch(50% 0.092 242)",
+          "oklch(61% 0.083 242)",
+          "oklch(73% 0.060 242)",
+          "oklch(84% 0.037 242)",
+          "oklch(95% 0.014 242)"
+        ]
+      },
+      "data-ochre": {
+        "role": "data",
+        "displayName": "Ochre",
+        "canonical": "#c07f12",
+        "tonalRamp": [
+          "oklch(15% 0.067 72)",
+          "oklch(27% 0.107 72)",
+          "oklch(38% 0.134 72)",
+          "oklch(50% 0.134 72)",
+          "oklch(61% 0.121 72)",
+          "oklch(73% 0.087 72)",
+          "oklch(84% 0.054 72)",
+          "oklch(95% 0.020 72)"
+        ]
+      },
+      "data-green": {
+        "role": "data",
+        "displayName": "Field Green",
+        "canonical": "#3b7a5c",
+        "tonalRamp": [
+          "oklch(15% 0.041 161)",
+          "oklch(27% 0.065 161)",
+          "oklch(38% 0.081 161)",
+          "oklch(50% 0.081 161)",
+          "oklch(61% 0.073 161)",
+          "oklch(73% 0.053 161)",
+          "oklch(84% 0.033 161)",
+          "oklch(95% 0.012 161)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero claim."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "case-title": {
+        "displayName": "Case title",
+        "purpose": "Case study titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Jobs, builds and fact groups."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero introduction."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Captions, status and technology names."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state",
+        "value": "0.2s",
+        "purpose": "Hover and selection color changes."
+      },
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "K-Means points (0.45s) and centers (0.65s)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "columns",
+        "value": "860px"
+      },
+      {
+        "name": "compact",
+        "value": "640px"
+      },
+      {
+        "name": "tiny",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "description": "The main action of a view.",
+      "html": "<button class=\"ds-btn\">Email me</button>",
+      "css": ".ds-btn{font-family:\"Schibsted Grotesk\",sans-serif;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:3.1rem;padding:.6rem 1.4rem;border-radius:6px;font-size:1.0625rem;line-height:1.6;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s,color .2s;border:1px solid #7c1f2b;background:#7c1f2b;color:#fff}.ds-btn:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}.ds-btn:active{transform:translateY(1px)}.ds-btn:hover{background:#5f1520;border-color:#5f1520}.ds-btn[disabled]{opacity:.55;cursor:default}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "description": "Secondary action beside a primary one.",
+      "html": "<button class=\"ds-quiet\">Download CV (PDF)</button>",
+      "css": ".ds-quiet{font-family:\"Schibsted Grotesk\",sans-serif;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:3.1rem;padding:.6rem 1.4rem;border-radius:6px;font-size:1.0625rem;line-height:1.6;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s,color .2s;border:1px solid #858d9b;background:none;color:#16191f}.ds-quiet:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}.ds-quiet:active{transform:translateY(1px)}.ds-quiet:hover{border-color:#16191f;background:#f3f5f8}",
+      "refersTo": "button-quiet"
+    },
+    {
+      "name": "Segment Buttons",
+      "kind": "custom",
+      "description": "Choose one small value inside a figure.",
+      "html": "<div class=\"ds-seg\" role=\"group\" aria-label=\"Segments\"><button aria-pressed=\"false\">2</button><button aria-pressed=\"false\">3</button><button aria-pressed=\"true\">4</button></div>",
+      "css": ".ds-seg{display:flex;gap:.35rem}.ds-seg button{font-family:\"Schibsted Grotesk\",sans-serif;font-size:1.0625rem;font-weight:600;width:2.75rem;height:2.75rem;border:1px solid #858d9b;background:#fff;color:#16191f;border-radius:6px;cursor:pointer;transition:background .2s,color .2s}.ds-seg button:hover{border-color:#16191f}.ds-seg button[aria-pressed=true]{background:#16191f;color:#fff;border-color:#16191f}.ds-seg button:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}",
+      "refersTo": "segment"
+    },
+    {
+      "name": "Language Switch",
+      "kind": "custom",
+      "description": "Joined EN/ID toggle in the header.",
+      "html": "<div class=\"ds-lang\" role=\"group\" aria-label=\"Language\"><button aria-pressed=\"true\">EN</button><button aria-pressed=\"false\">ID</button></div>",
+      "css": ".ds-lang{display:inline-flex;border:1px solid #d9dde4;border-radius:6px;overflow:hidden}.ds-lang button{font-family:\"Schibsted Grotesk\",sans-serif;border:0;background:none;min-width:2.75rem;min-height:2.75rem;font-size:.9rem;font-weight:600;color:#535966;cursor:pointer;transition:background .2s,color .2s}.ds-lang button:hover{background:#f3f5f8}.ds-lang button[aria-pressed=true]{background:#16191f;color:#fff}.ds-lang button:focus-visible{outline:3px solid #2c6a94;outline-offset:-4px}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Section links in the sticky white bar.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#\">Work</a><a href=\"#\">Code</a><a href=\"#\">Experience</a></nav>",
+      "css": ".ds-nav{font-family:\"Schibsted Grotesk\",sans-serif;display:flex;gap:.25rem;background:#fff;border-bottom:1px solid #d9dde4;padding:.5rem}.ds-nav a{color:#535966;text-decoration:none;padding:.65rem .75rem;border-radius:6px;transition:color .2s,background .2s}.ds-nav a:hover{color:#16191f;background:#f3f5f8}.ds-nav a:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}"
+    },
+    {
+      "name": "Hairline Rows",
+      "kind": "custom",
+      "description": "Comparable items as ruled rows.",
+      "html": "<dl class=\"ds-rows\"><div><dt>AI Travel Assistant</dt><dd>Requirement to RFS, including technical validation and UAT/FUT.</dd></div><div><dt>ChatGPT bundles</dt><dd>Bundled packages, requirement to RFS.</dd></div></dl>",
+      "css": ".ds-rows{font-family:\"Schibsted Grotesk\",sans-serif;line-height:1.6;color:#16191f;margin:0;border-top:1px solid #d9dde4}.ds-rows div{display:grid;grid-template-columns:1fr 2fr;gap:1.5rem;padding:1.05rem 0;border-bottom:1px solid #d9dde4}.ds-rows dt{font-weight:650}.ds-rows dd{margin:0;color:#535966}"
+    },
+    {
+      "name": "Figure Panel",
+      "kind": "card",
+      "description": "Holds one evidence chart and its source caption.",
+      "html": "<figure class=\"ds-fig\"><svg viewBox=\"0 0 300 130\" role=\"img\" aria-label=\"Sentiment accuracy, training and validation\"><path d=\"M10 110H290\" stroke=\"#cbd1da\"/><polyline points=\"10,104 41,66 72,56 103,48 134,42 166,40 197,35 228,34 259,33 290,31\" fill=\"none\" stroke=\"#7c1f2b\" stroke-width=\"3\"/><polyline points=\"10,73 41,66 72,61 103,56 134,55 166,51 197,51 228,52 259,54 290,50\" fill=\"none\" stroke=\"#2c6a94\" stroke-width=\"3\"/><text x=\"290\" y=\"20\" text-anchor=\"end\" fill=\"#7c1f2b\">Training 98.4%</text><text x=\"290\" y=\"74\" text-anchor=\"end\" fill=\"#2c6a94\">Validation 93.1%</text></svg><figcaption>Sentiment accuracy per epoch, from the training log in the repository.</figcaption></figure>",
+      "css": ".ds-fig{font-family:\"Schibsted Grotesk\",sans-serif;margin:0;background:#f3f5f8;border-radius:6px;padding:1.25rem}.ds-fig svg{display:block;width:100%}.ds-fig text{font-weight:650;font-size:13px}.ds-fig figcaption{color:#535966;font-size:.95rem;line-height:1.45;margin-top:.9rem}",
+      "refersTo": "figure-panel"
+    },
+    {
+      "name": "Release Track",
+      "kind": "custom",
+      "description": "An ordered process; only the final stage is filled.",
+      "html": "<ol class=\"ds-track\"><li>Requirement</li><li>BID</li><li>UAT / FUT</li><li>RFS</li></ol>",
+      "css": ".ds-track{font-family:\"Schibsted Grotesk\",sans-serif;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);color:#16191f}.ds-track li{position:relative;padding:1.7rem .75rem 0 0;font-weight:600;line-height:1.3}.ds-track li::before{content:\"\";position:absolute;top:.44rem;left:0;right:0;height:2px;background:#7c1f2b}.ds-track li:last-child::before{display:none}.ds-track li::after{content:\"\";box-sizing:border-box;position:absolute;top:0;left:0;width:1rem;height:1rem;border-radius:50%;background:#fff;border:2px solid #7c1f2b}.ds-track li:last-child::after{background:#7c1f2b}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Straight Case File",
+    "overview": "The site takes the familiar shape of a product-manager portfolio, by the user's choice, and earns attention through what each case holds: a release track, a runnable K-Means plot, a training curve, real app screens. The page stays white and quiet so the evidence is the most detailed thing on it.\n\nOne maroon, taken from the blazer in the portrait, marks what can be acted on and what is Fadhlil's own thread through the work. Everything else is ink, cool grey and hairlines.",
+    "keyCharacteristics": [
+      "White page, cool grey-blue fields, one maroon.",
+      "One variable sans at every level.",
+      "Hairline rows instead of cards.",
+      "Flat surfaces with 6px corners.",
+      "Evidence figures drawn in the site's own colors and type."
+    ],
+    "rules": [
+      {
+        "name": "The One Blazer Rule",
+        "body": "Maroon is the only brand accent. Blue, ochre and green belong to data; blue alone also serves focus.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Selects Rule",
+        "body": "A selected toggle fills with ink, never maroon, so state and action stay distinct.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do give a case real evidence: a chart from logged data, a working method or actual app screens.",
+      "Do label synthetic data as synthetic beside the figure.",
+      "Do write every visible string, alt text and chart label in English and Indonesian.",
+      "Do keep every button at least 2.75rem tall.",
+      "Do use hairline rows for lists of comparable items."
+    ],
+    "donts": [
+      "Don't use stock thumbnails or device mockups as if they were project screenshots.",
+      "Don't show skills as percentages or bars.",
+      "Don't add shadows; separate surfaces with wash, field or a hairline.",
+      "Don't use ochre or green outside data.",
+      "Don't set ochre (#c07f12) as text; it reaches only about 3:1 on wash."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "7cc6c36b71f51acf205c3e367e281a448be775608c5a50591014e98df28c4461"
+  }
+}

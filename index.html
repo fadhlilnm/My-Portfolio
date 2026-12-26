@@ -1,872 +1,229 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fadhlil Naufal Mahardian, Product Development</title>
+<meta name="description" content="Product Development at Telkomsel. Fadhlil takes telco products from requirement to release, and also builds the apps and trains the models.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://my-portfolio-brown-ten-57.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fadhlil Naufal Mahardian, Product Development">
+<meta property="og:description" content="I take telco products from requirement to release. I also build the apps and train the models.">
+<meta property="og:url" content="https://my-portfolio-brown-ten-57.vercel.app/">
+<meta property="og:image" content="https://my-portfolio-brown-ten-57.vercel.app/assets/images/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/fotoalmet.png" alt="Fadhlil Naufal Mahardian" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Fadhlil Naufal Mahardian">Fadhlil Naufal M</h1>
-
-          <p class="title">Product | Web & Android Developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a  href="https://mail.google.com/mail/?view=cm&fs=1&to=fadhlilnaufal19@gmail.com" class="contact-link">fadhlilnaufal19@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+6285892950509" class="contact-link">0858-9295-0509</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">December 19, 2003</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Depok, Jawa Barat, Indonesia</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/fadhlil-naufal-mahardian/" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/fadhlilnm" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="mailto:fadhlilnaufal19@gmail.com" class="social-link">
-              <ion-icon name="mail-outline"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-
-  <p>
-    I am a committed and skilled Developer and Product Configurator with a strong background in web and mobile development, product strategy, and familiarity with IT business processes. My experience working across both the technical and business sides of product development demonstrates my adaptability and commitment.
-  </p>
+<a class="skip" href="#main" data-id="Langsung ke isi">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">Fadhlil Naufal M.</a>
+    <nav aria-label="Main">
+      <a href="#work" data-id="Karya">Work</a>
+      <a href="#code" data-id="Kode">Code</a>
+      <a href="#experience" data-id="Pengalaman">Experience</a>
+      <a href="#contact" data-id="Kontak">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-lang="id" aria-pressed="false" aria-label="Bahasa Indonesia">ID</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero wrap" id="top">
+  <div class="hero-copy">
+    <h1 data-id="Saya membawa produk telko dari requirement sampai rilis.">I take telco products from requirement to release.</h1>
+    <p class="lead" data-id="Saya Fadhlil Naufal Mahardian, Product Development di Telkomsel melalui PT Code Development Indonesia. Saya lulusan Informatika, jadi saya juga bisa membangun aplikasinya dan melatih modelnya.">I’m Fadhlil Naufal Mahardian, in Product Development at Telkomsel through PT Code Development Indonesia. I’m an Informatics graduate, so I can also build the app and train the model.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:fadhlilnaufal19@gmail.com" data-id="Email saya">Email me</a>
+      <a class="btn quiet" href="assets/Fadhlil-Naufal-Mahardian-CV.pdf" download data-id="Unduh CV (PDF)">Download CV (PDF)</a>
+    </div>
+  </div>
+  <div class="portrait"><img src="assets/images/portrait.webp" width="854" height="892" alt="Fadhlil Naufal Mahardian" data-alt-id="Foto Fadhlil Naufal Mahardian" fetchpriority="high"></div>
 </section>
 
+<section class="work" id="work">
+  <div class="wrap">
+    <h2 data-id="Karya pilihan">Selected work</h2>
+  </div>
 
-        <!--
-          - service
-        -->
+  <article class="case wrap" id="telkomsel">
+    <div class="case-head">
+      <h3 data-id="Merilis produk digital Telkomsel">Shipping digital products at Telkomsel</h3>
+      <p class="meta" data-id="Product Development, Mar 2025 sampai sekarang">Product Development, Mar 2025 to now</p>
+    </div>
+    <p class="case-text" data-id="Saya mengelola produk secara menyeluruh: menggali kebutuhan, menyelaraskan tim bisnis dan teknis, lalu mengawal tata kelola sampai produk tayang. Saya juga menjalankan strategi bundling dan go-to-market bersama mitra internal dan pihak ketiga.">I run products end to end: gather the requirement, align business and technical teams, then carry it through governance until it is live. I also work on bundling strategy and go-to-market with internal and third-party partners.</p>
+    <ol class="stages" aria-label="Release process">
+      <li><span data-id="Requirement">Requirement</span></li>
+      <li><span data-id="Validasi teknis">Technical validation</span></li>
+      <li><span>BID</span></li>
+      <li><span>UAT / FUT</span></li>
+      <li><span>RFC</span></li>
+      <li><span>RFS</span></li>
+    </ol>
+    <dl class="products">
+      <div><dt>VNSP</dt><dd data-id="Dari requirement sampai RFS. Mengelola 3.000+ data konfigurasi dan settlement untuk akurasi setup dan pelacakan pendapatan.">Requirement to RFS. Managed 3,000+ configuration and settlement records behind accurate setup and revenue tracking.</dd></div>
+      <div><dt>AI Travel Assistant</dt><dd data-id="Dari requirement sampai RFS, termasuk validasi teknis dan UAT/FUT.">Requirement to RFS, including technical validation and UAT/FUT.</dd></div>
+      <div><dt data-id="Paket bundling ChatGPT">ChatGPT bundles</dt><dd data-id="Paket bundling, dari requirement sampai RFS.">Bundled packages, requirement to RFS.</dd></div>
+      <div><dt>SIMPATI Terbaik Untukmu</dt><dd data-id="Mengoordinasikan implementasi lintas stakeholder agar kebutuhan bisnis dan eksekusi teknis selaras.">Coordinated implementation across stakeholders so business needs and technical execution stayed aligned.</dd></div>
+    </dl>
+  </article>
 
-        <section class="service">
+  <article class="case wrap split" id="cloudmax">
+    <div>
+      <div class="case-head">
+        <h3 data-id="Mencari tahu CloudMAX untuk siapa">Finding out who CloudMAX is for</h3>
+        <p class="meta" data-id="Internship Product Development Telkomsel, Sep sampai Des 2024">Telkomsel Product Development internship, Sep to Dec 2024</p>
+      </div>
+      <p class="case-text" data-id="Saya menganalisis survei 1.000 responden dengan Python, Pandas, dan scikit-learn, lalu mengelompokkannya dengan K-Means berdasarkan demografi, pendapatan, kebutuhan penyimpanan, dan preferensi belanja. Hasilnya menjadi rekomendasi positioning dan target pelanggan.">I analysed a 1,000-respondent survey with Python, Pandas and scikit-learn, then grouped people with K-Means by demographics, income, storage needs and spending preference. The segments became recommendations for positioning and targeting.</p>
+      <ul class="plain">
+        <li data-id="Membuat aplikasi prototipe untuk memvalidasi integrasi Google Drive API.">Built a prototype app to validate the Google Drive API integration.</li>
+        <li data-id="Menganalisis churn dan pola adopsi untuk model pertumbuhan go-to-market.">Analysed churn and adoption patterns for the go-to-market growth model.</li>
+        <li data-id="Menyusun spesifikasi fungsional dan API untuk ProtekSi Kecil.">Wrote functional and API specifications for ProtekSi Kecil.</li>
+      </ul>
+    </div>
+    <figure class="figure" id="km">
+      <svg id="km-plot" viewBox="0 0 560 400" role="img" aria-label="Scatter plot of synthetic respondents grouped by K-Means" data-aria-id="Diagram sebar responden sintetis yang dikelompokkan dengan K-Means"></svg>
+      <div class="km-ctl">
+        <div class="seg" role="group" aria-label="Number of segments" data-aria-id="Jumlah segmen">
+          <span data-id="Segmen">Segments</span>
+          <button type="button" data-k="2" aria-pressed="false">2</button>
+          <button type="button" data-k="3" aria-pressed="false">3</button>
+          <button type="button" data-k="4" aria-pressed="true">4</button>
+        </div>
+        <button type="button" class="btn small" id="km-run" data-id="Jalankan K-Means">Run K-Means</button>
+        <p id="km-status" role="status"></p>
+      </div>
+      <figcaption data-id="Coba sendiri metodenya. Titik-titik ini data sintetis, bukan hasil survei.">Try the method yourself. These points are synthetic, not the survey results.</figcaption>
+    </figure>
+  </article>
 
-          <h3 class="h3 service-title">What i'm doing</h3>
-<ul class="service-list">
+  <article class="case wrap split flip" id="gojek">
+    <div>
+      <div class="case-head">
+        <h3 data-id="Membaca 10.000 ulasan Gojek">Reading 10,000 Gojek reviews</h3>
+        <p class="meta" data-id="Tugas akhir, Nov 2024 sampai Agu 2025">Final thesis, Nov 2024 to Aug 2025</p>
+      </div>
+      <p class="case-text" data-id="Saya melatih model IndoBERT dengan BiLSTM untuk memberi dua label pada setiap ulasan: sentimennya (positif, negatif, netral) dan topiknya (layanan, performa, harga). Bagi tim product, itu mengubah tumpukan ulasan menjadi daftar hal yang perlu diperbaiki.">I trained an IndoBERT and BiLSTM model that gives each review two labels: its sentiment (positive, negative, neutral) and its subject (service, performance, pricing). For a product team, that turns a pile of reviews into a list of what to fix.</p>
+      <p class="case-text" data-id="Akurasi sentimen mencapai 98,4% pada data latih dan 93,1% pada data validasi. Akurasi topik pada data validasi 96,1%.">Sentiment accuracy reached 98.4% on training data and 93.1% on validation data. Subject accuracy on validation data was 96.1%.</p>
+      <a class="link" href="https://github.com/fadhlilnm/Sentiment-Analysis-BERT-BiLSTM" data-id="Lihat kode di GitHub">See the code on GitHub</a>
+    </div>
+    <figure class="figure">
+      <svg id="acc" viewBox="0 0 560 360" role="img" aria-label="Sentiment accuracy over ten epochs. Training rises from 76.5% to 98.4%, validation from 86.0% to 93.1%." data-aria-id="Akurasi sentimen selama sepuluh epoch. Data latih naik dari 76,5% ke 98,4%, validasi dari 86,0% ke 93,1%."></svg>
+      <figcaption data-id="Akurasi sentimen per epoch, dari log pelatihan di repositori.">Sentiment accuracy per epoch, from the training log in the repository.</figcaption>
+    </figure>
+  </article>
 
-  <li class="service-item">
-    <div class="service-icon-box">
-      <img src="./assets/images/icon-dev.svg" alt="Android dev icon" width="40">
+  <article class="case wrap" id="inwarkop">
+    <img class="wide" src="assets/images/inwarkop.webp" width="1600" height="900" loading="lazy" alt="inWarkop app screens: choose a Jakarta area, browse coffee stalls, filter by rating and Wi-Fi" data-alt-id="Layar aplikasi inWarkop: memilih wilayah Jakarta, melihat daftar warkop, menyaring berdasarkan rating dan Wi-Fi">
+    <div class="case-foot">
+      <div class="case-head">
+        <h3 data-id="inWarkop, pencari warkop di Jakarta">inWarkop, a coffee stall finder for Jakarta</h3>
+        <p class="meta" data-id="Capstone Bangkit 2024, Mei sampai Jun 2024">Bangkit 2024 capstone, May to Jun 2024</p>
+      </div>
+      <div>
+        <p class="case-text" data-id="Aplikasi Android Kotlin dari tim tujuh orang. Saya salah satu dari dua mobile developer, mengerjakan antarmuka, integrasi backend untuk pencarian lokasi, dan arsitektur aplikasi.">A Kotlin Android app by a team of seven. I was one of two mobile developers, working on the interface, the backend integration for location search, and the app architecture.</p>
+        <a class="link" href="https://github.com/fadhlilnm/C241-PR542" data-id="Lihat proyek di GitHub">See the project on GitHub</a>
+      </div>
     </div>
-    <div class="service-content-box">
-      <h4 class="h4 service-item-title">Android Development</h4>
-      <p class="service-item-text">Build Kotlin-based Android apps using modern components and clean architecture, as well as cross-platform applications with Flutter (Dart) integrated with RESTful APIs.</p>
-    </div>
-  </li>
-
-  <li class="service-item">
-    <div class="service-icon-box">
-      <img src="./assets/images/icon-app.svg" alt="Flutter icon" width="40">
-    </div>
-    <div class="service-content-box">
-      <h4 class="h4 service-item-title">Product Development</h4>
-      <p class="service-item-text">End-to-end product development from requirement gathering, technical validation, API integration, UAT/FUT testing, and coordinating with cross-functional stakeholders to ensure smooth product delivery.</p>
-    </div>
-  </li>
-
-  <li class="service-item">
-    <div class="service-icon-box">
-      <img src="./assets/images/icon-design.svg" alt="Web dev icon" width="40">
-    </div>
-    <div class="service-content-box">
-      <h4 class="h4 service-item-title">Web Development</h4>
-      <p class="service-item-text">React projects, APIs, AI Model Implementation and dashboards</p>
-    </div>
-  </li>
-
-  <li class="service-item">
-    <div class="service-icon-box">
-      <img src="./assets/images/icon-photo.svg" alt="ML icon" width="40">
-    </div>
-    <div class="service-content-box">
-      <h4 class="h4 service-item-title">Machine Learning & Data</h4>
-      <p class="service-item-text">Building ML models for prediction, segmentation, and user-behavior analysis to support product strategy and decision-making. Developed a Sentiment Analysis model using a BERT-BiLSTM architecture for my final thesis, achieving 98% accuracy in classifying Positive, Negative, and Neutral sentiments.</p>
-    </div>
-  </li>
-
-</ul>
+  </article>
 </section>
 
-
-        <!--
-          - testimonials
-        -->
-
-  
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Fadhlil Naufal Mahardian was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          
-<ol class="timeline-list">
-
-  <li class="timeline-item">
-    <h4 class="h4 timeline-item-title">Universitas Telkom — Bandung, Indonesia</h4>
-    <span>Sep 2021 — Present</span>
-    <p class="timeline-text">
-      GPA 3.69/4.00. Relevant: Database Systems, Software Engineering, OOP, Distributed Systems, Algorithms, Statistics, Operating Systems, Algorithm Strategy, Data Structures, Machine Learning.
-    </p>
-  </li>
-
-  <li class="timeline-item">
-    <h4 class="h4 timeline-item-title">SMA Muhammadiyah 2 Depok — Depok, Jawa Barat</h4>
-    <span>Jul 2018 — Jun 2021</span>
-    <p class="timeline-text">Specialization in Mathematics and Natural Sciences (Score 88.73/100).</p>
-  </li>
-
-</ol>
-
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          
-<ol class="timeline-list">
-
-  <li class="timeline-item">
-    <h4 class="h4 timeline-item-title">Product Development — PT. Code Development Indonesia (Placement at Telkomsel)</h4>
-    <span>Mar 2025 — Present · Jakarta, Indonesia</span>
-    <p class="timeline-text">
-      I developed Telkomsel products such as VNSP, AI Travel Assistant, and ChatGPT bundling packages end-to-end—from requirement gathering, 
-      technical validation, BID creation, and UAT/FUT testing until RFC and RFS release. I also coordinated the implementation of SIMPATI Terbaik Untukmu 
-      products across multiple stakeholders to ensure alignment between business needs and technical execution. Additionally, I managed over 3,000 VNSP configuration 
-      and settlement data records to support accurate product setup and revenue tracking.
-    </p>
-  </li>
-
-  <li class="timeline-item">
-    <h4 class="h4 timeline-item-title">Telkomsel Loyalty & Engagement Enthusiast — PT Telekomunikasi Selular</h4>
-    <span>Sep 2024 — Dec 2024 · Jakarta, Indonesia</span>
-    <p class="timeline-text">
-      I designed and validated the Google Drive API integration for the CloudMAX ecosystem by developing a dummy application, 
-      testing compatibility, and implementing the complete connection flow into the existing platform. 
-      I supported the Traction Day product showcase through coordination and execution to ensure smooth stakeholder engagement. 
-      I also conducted market segmentation using clustering analysis on Telkomsel MSISDN data, analyzed paid user growth and churn patterns, 
-      and built a baseline model to support CloudMAX growth and go-to-market strategies. Additionally, I developed functional and API requirement specifications for the ProtekSi 
-      Kecil product based on Figma user flows to align business and technical development.
-    </p>
-  </li>
-
-  <li class="timeline-item">
-    <h4 class="h4 timeline-item-title">Programmer Internship — Pusdatin Kebencanaan BPBD Provinsi DKI Jakarta</h4>
-    <span>Jul 2024 — Aug 2024 · Jakarta, Indonesia</span>
-    <p class="timeline-text">
-      Build a Flutter call center app; integrate mentor‑provided APIs across multiple endpoints using http package; deliver features per requirements.
-    </p>
-  </li>
-
-  <li class="timeline-item">
-    <h4 class="h4 timeline-item-title">Bangkit Academy — MSIB 6 (Android)</h4>
-    <span>Feb 2024 — Jun 2024 · Bandung, Indonesia</span>
-    <p class="timeline-text">
-      Completed Android learning tracks and a final team project; asynchronous courses via Dicoding with mentor discussion forums.
-    </p>
-  </li>
-
-</ol>
-
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          
-<ul class="skills-list content-card">
-  <li class="skills-item">
-    <div class="title-wrapper"><h5 class="h5">Kotlin / Android</h5><data value="80">80%</data></div>
-    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
-  </li>
-  <li class="skills-item">
-    <div class="title-wrapper"><h5 class="h5">Flutter (Dart)</h5><data value="75">75%</data></div>
-    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 75%;"></div></div>
-  </li>
-  <li class="skills-item">
-    <div class="title-wrapper"><h5 class="h5">React / Web</h5><data value="70">70%</data></div>
-    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 70%;"></div></div>
-  </li>
-  <li class="skills-item">
-    <div class="title-wrapper"><h5 class="h5">Python / ML (TFLite)</h5><data value="60">60%</data></div>
-    <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 60%;"></div></div>
-  </li>
-</ul>
-
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-    <li class="project-item  active" data-filter-item data-category="applications">
-      <a href="https://github.com/fadhlilnm/callcenter" target="_blank" rel="noreferrer">
-        <figure class="project-img">
-          <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-          <img src="./assets/images/project-4.png" alt="Call Center App (Flutter)" loading="lazy">
-        </figure>
-        <h3 class="project-title">Call Center App</h3>
-        <p class="project-category">Applications</p>
-      </a>
-    </li>
-    
-
-    <li class="project-item  active" data-filter-item data-category="applications">
-      <a href="https://github.com/fadhlilnm/Aplikasi-Pendeteksi-Kanker" target="_blank" rel="noreferrer">
-        <figure class="project-img">
-          <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-          <img src="./assets/images/project-6.png" alt="Asclepius — Cancer Detection (ML/TFLite)" loading="lazy">
-        </figure>
-        <h3 class="project-title">Asclepius — Cancer Detection (ML/TFLite)</h3>
-        <p class="project-category">Applications</p>
-      </a>
-    </li>
-    
-
-    <li class="project-item  active" data-filter-item data-category="applications">
-      <a href="https://github.com/fadhlilnm/StoryApp" target="_blank" rel="noreferrer">
-        <figure class="project-img">
-          <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-          <img src="./assets/images/project-8.jpg" alt="Story App (Android)" loading="lazy">
-        </figure>
-        <h3 class="project-title">Story App</h3>
-        <p class="project-category">Applications</p>
-      </a>
-    </li>
-    
-
-    <li class="project-item  active" data-filter-item data-category="applications">
-      <a href="https://github.com/fadhlilnm/Github-User" target="_blank" rel="noreferrer">
-        <figure class="project-img">
-          <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-          <img src="./assets/images/project-7.png" alt="GitHub User (Android)" loading="lazy">
-        </figure>
-        <h3 class="project-title">GitHub User</h3>
-        <p class="project-category">Applications</p>
-      </a>
-    </li>
-    
-
-    <li class="project-item  active" data-filter-item data-category="web design">
-      <a href="https://www.figma.com/file/uqjVcjeUBY6HEiBDbTBZaj/Project-MentalBuddy?type=design&node-id=0%3A1&mode=design" target="_blank" rel="noreferrer">
-        <figure class="project-img">
-          <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-          <img src="./assets/images/project-3.jpg" alt="MentalBuddy — UI Design (Figma)" loading="lazy">
-        </figure>
-        <h3 class="project-title">MentalBuddy — UI Design (Figma)</h3>
-        <p class="project-category">Web Design</p>
-      </a>
-    </li>
-    
-    <li class="project-item  active" data-filter-item data-category="web development">
-      <a href="https://github.com/fadhlilnm/AI-Chatbot-With-Voice-Command" target="_blank" rel="noreferrer">
-        <figure class="project-img">
-          <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-          <img src="./assets/images/project-9.png" alt="Ai Chatbot with RAG" loading="lazy">
-        </figure>
-        <h3 class="project-title">AI Chatbot with RAG</h3>
-        <p class="project-category">Web Development</p>
-      </a>
-    </li>
-
-    <li class="project-item  active" data-filter-item data-category="web development">
-      <a href="https://github.com/fadhlilnm/airplane-website" target="_blank" rel="noreferrer">
-        <figure class="project-img">
-          <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-          <img src="./assets/images/project-2.png" alt="Airplane Website (React)" loading="lazy">
-        </figure>
-        <h3 class="project-title">Airplane Website</h3>
-        <p class="project-category">Web Development</p>
-      </a>
-    </li>
+<section class="code wrap" id="code">
+  <div class="code-intro">
+    <h2 data-id="Yang pernah saya bangun">Things I’ve built</h2>
+    <figure>
+      <img src="assets/images/voice-chatbot.webp" width="1344" height="840" loading="lazy" alt="Voice AI Chatbot window with a message field and a microphone button" data-alt-id="Jendela Voice AI Chatbot dengan kolom pesan dan tombol mikrofon">
+      <figcaption data-id="Voice AI Chatbot, berjalan di browser.">Voice AI Chatbot, running in the browser.</figcaption>
+    </figure>
+  </div>
+  <ul class="builds">
+    <li><h3><a href="https://github.com/fadhlilnm/AI-Chatbot-With-Voice-Command">Voice AI Chatbot</a></h3><p data-id="Tanya jawab lewat suara atas dokumen PDF dan PPTX internal, dengan retrieval-augmented generation.">Ask questions by voice and get answers from internal PDF and PPTX files, using retrieval-augmented generation.</p><span>React, Node.js, Gemini</span></li>
+    <li><h3>Nexava IMS</h3><p data-id="Sistem manajemen inventaris berbasis web dengan data dan pemantauan operasional real-time.">Web inventory management with real-time data and operational monitoring.</p><span>JavaScript</span></li>
+    <li><h3><a href="https://github.com/fadhlilnm/callcenter">BPBD Call Center</a></h3><p data-id="Aplikasi call center untuk BPBD DKI Jakarta: panggilan darurat, tiket, berita, dan cuaca.">Call center app for Jakarta’s disaster agency: emergency calls, tickets, news and weather.</p><span>Flutter</span></li>
+    <li><h3><a href="https://github.com/fadhlilnm/Aplikasi-Pendeteksi-Kanker">Asclepius</a></h3><p data-id="Menganalisis gambar di perangkat untuk deteksi kanker dan menampilkan skor keyakinan. Proyek kelas Dicoding.">Analyses images on the device for cancer detection and shows a confidence score. Dicoding course project.</p><span>Kotlin, TensorFlow Lite</span></li>
+    <li><h3><a href="https://github.com/fadhlilnm/airplane-website">Airplane Route Finder</a></h3><p data-id="Membandingkan Dijkstra dan Branch and Bound pada rute antarkota di Indonesia.">Compares Dijkstra with Branch and Bound on routes between Indonesian cities.</p><span>React</span></li>
+    <li><h3><a href="https://github.com/fadhlilnm/StoryApp">Story App</a></h3><p data-id="Berbagi cerita dengan kamera, peta, dan penyimpanan lokal. Proyek kelas Dicoding.">Story sharing with camera, maps and local storage. Dicoding course project.</p><span>Kotlin</span></li>
+    <li><h3><a href="https://github.com/fadhlilnm/Github-User">GitHub User</a></h3><p data-id="Mencari profil pengguna GitHub lewat API. Proyek kelas Dicoding.">Looks up GitHub user profiles through the API. Dicoding course project.</p><span>Kotlin</span></li>
+    <li><h3><a href="https://www.figma.com/file/uqjVcjeUBY6HEiBDbTBZaj/Project-MentalBuddy?type=design&amp;node-id=0%3A1&amp;mode=design">MentalBuddy</a></h3><p data-id="Desain antarmuka.">Interface design.</p><span>Figma</span></li>
+  </ul>
+</section>
+
+<section class="exp" id="experience">
+  <div class="wrap">
+    <h2 data-id="Pengalaman">Experience</h2>
+    <ol class="jobs">
+      <li>
+        <p class="when" data-id="Mar 2025 – sekarang">Mar 2025 – now</p>
+        <div><h3>Product Development</h3><p class="org" data-id="PT Code Development Indonesia, penempatan di Telkomsel">PT Code Development Indonesia, placed at Telkomsel</p>
+        <p data-id="Siklus hidup produk, bundling dan go-to-market, koordinasi mitra, serta tata kelola dari BID sampai RFS.">Product lifecycle, bundling and go-to-market, partner coordination, and governance from BID to RFS.</p></div>
+      </li>
+      <li>
+        <p class="when" data-id="Sep – Des 2024">Sep – Dec 2024</p>
+        <div><h3 data-id="Product Development, internship">Product Development, internship</h3><p class="org">PT Telekomunikasi Selular</p>
+        <p data-id="Segmentasi pelanggan CloudMAX, prototipe Google Drive API, analisis churn, dan dukungan acara showcase produk.">CloudMAX customer segmentation, Google Drive API prototype, churn analysis, and product showcase support.</p></div>
+      </li>
+      <li>
+        <p class="when" data-id="Jul – Sep 2024">Jul – Sep 2024</p>
+        <div><h3 data-id="Mobile Developer, internship">Mobile Developer, internship</h3><p class="org">BPBD DKI Jakarta</p>
+        <p data-id="Aplikasi Call Center dengan Flutter, terhubung ke REST API untuk autentikasi, tampilan data, dan tugas.">Call Center app in Flutter, connected to REST APIs for authentication, data display and tasks.</p></div>
+      </li>
+      <li>
+        <p class="when" data-id="Feb – Jun 2024">Feb – Jun 2024</p>
+        <div><h3 data-id="Peserta jalur Android">Android learning path</h3><p class="org">Bangkit Academy, MSIB 6</p>
+        <p data-id="Menuntaskan jalur Android dan proyek capstone inWarkop.">Completed the Android path and the inWarkop capstone.</p></div>
+      </li>
+      <li>
+        <p class="when">2021 – 2025</p>
+        <div><h3 data-id="Sarjana Informatika">Bachelor of Informatics</h3><p class="org">Telkom University</p>
+        <p data-id="IPK 3,69 dari 4,00.">GPA 3.69 out of 4.00.</p></div>
+      </li>
+    </ol>
+    <div class="facts">
+      <div>
+        <h3 data-id="Keahlian">Skills</h3>
+        <dl>
+          <div><dt data-id="Produk">Product</dt><dd data-id="Analisis kebutuhan, go-to-market, bundling, UAT/FUT, RFC/RFS, koordinasi stakeholder">Requirement analysis, go-to-market, bundling, UAT/FUT, RFC/RFS, stakeholder coordination</dd></div>
+          <div><dt>Data</dt><dd>Python, SQL, Pandas, scikit-learn, Matplotlib, Jupyter</dd></div>
+          <div><dt data-id="Aplikasi">Apps</dt><dd>Kotlin, Flutter, Dart, React, Node.js, Laravel, PHP, Go, JavaScript</dd></div>
+          <div><dt data-id="Bahasa">Languages</dt><dd data-id="Indonesia (mahir), Inggris (cakap)">Indonesian (advanced), English (proficient)</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3 data-id="Sertifikat Dicoding">Dicoding certificates</h3>
+        <dl>
+          <div><dt data-id="Jun 2024">Jun 2024</dt><dd>Belajar Pengembangan Aplikasi Android Intermediate <small>NVP7Q54LWZR0</small></dd></div>
+          <div><dt data-id="Apr 2024">Apr 2024</dt><dd>Belajar Penerapan Machine Learning untuk Android <small>ERZR1M5DNZYV</small></dd></div>
+          <div><dt data-id="Apr 2024">Apr 2024</dt><dd>Belajar Dasar AI <small>KEXL13994XG2</small></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2 data-id="Sedang mencari orang product? Mari bicara.">Hiring for a product role? Let’s talk.</h2>
+    <p class="mail"><a href="mailto:fadhlilnaufal19@gmail.com">fadhlilnaufal19@gmail.com</a>
+    <button type="button" id="copy" data-id="Salin alamat">Copy address</button></p>
+    <ul class="out">
+      <li><a href="https://www.linkedin.com/in/fadhlil-naufal-mahardian/">LinkedIn</a></li>
+      <li><a href="https://github.com/fadhlilnm">GitHub</a></li>
+      <li><a href="tel:+6285892950509">+62 858 9295 0509</a></li>
+      <li><a href="assets/Fadhlil-Naufal-Mahardian-CV.pdf" download data-id="Unduh CV">Download CV</a></li>
     </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.559082704116!2d106.8227!3d-6.4238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69ebe9a0f9d6d9%3A0x0!2sDepok%2C%20Jawa%20Barat!5e0!3m2!1sen!2sid!4v1700000000001" width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
-    </div>
-
-  </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+    <p class="place" data-id="Depok, Jawa Barat, Indonesia">Depok, West Java, Indonesia</p>
+  </div>
+</footer>
+<script src="assets/js/script.js"></script>
 </body>
-
 </html>

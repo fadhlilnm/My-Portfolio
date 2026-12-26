@@ -1,20 +1,18 @@
-# Personal Portfolio (vCard style)
+# Portfolio: Fadhlil Naufal Mahardian
 
-This is my personal portfolio site based on a vCard-style layout.
+Static site, no build step: `index.html`, `assets/css/style.css`, `assets/js/script.js`.
 
-## How to run locally
-Open `index.html` in your browser, or serve the folder with any static server:
+Run it locally:
+
 ```bash
-npx serve .
-# or
-python -m http.server 8080
+python3 -m http.server 8080
 ```
 
-## Deploy to GitHub Pages
-1. Create a new GitHub repository and push these files (keep `index.html` at the root).
-2. Go to **Settings → Pages**, select the `main` branch (folder `/root`), then **Save**.
-3. Your site will be available at: `https://<username>.github.io/<repo-name>`.
+## Editing
 
-## Credits
-UI structure inspired by open-source vCard portfolio themes.
-If you prefer to retain the original license notice, add the upstream LICENSE file as needed.
+- **Text:** English is the element's content. Indonesian is the `data-id` attribute on the same element. Change both together.
+- **CV:** replace `assets/Fadhlil-Naufal-Mahardian-CV.pdf`, keeping the file name.
+- **Accuracy chart:** the values in `script.js` come from `ta.py` in the `Sentiment-Analysis-BERT-BiLSTM` repository.
+- **K-Means demo:** runs on synthetic points, not survey data.
+
+The font is Schibsted Grotesk (SIL OFL, see `assets/fonts/OFL.txt`).
