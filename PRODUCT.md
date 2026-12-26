@@ -13,7 +13,7 @@ Static HTML/CSS/JS, no build step, hosted on Vercel (existing).
 Recruiters and hiring managers for product roles (Product Development, PM, Product Owner), mostly Indonesian telco/tech, scanning many candidates quickly. Secondary: engineering-minded reviewers checking GitHub.
 
 ## Product Purpose
-Personal portfolio of Fadhlil Naufal Mahardian. Success: a product recruiter understands in one visit that Fadhlil takes telco products from requirement to release and can also build and analyse, then emails or opens LinkedIn.
+Personal portfolio of Fadhlil Naufal Mahardian. Success: a product recruiter understands in one visit that Fadhlil takes telco products from idea to launch and can also build and analyse, then emails or opens LinkedIn.
 
 ## Positioning
 One person who has run a Telkomsel product through requirement, BID, UAT/FUT, RFC and RFS, and has also shipped the Flutter/Kotlin apps and trained the models personally.
