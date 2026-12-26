@@ -1,274 +1,222 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T05:27:26Z",
+  "generatedAt": "2026-12-26T05:43:40Z",
   "title": "Design System: Fadhlil Naufal Mahardian Portfolio",
   "extensions": {
     "colorMeta": {
-      "paper": {
+      "marigold": {
+        "role": "primary",
+        "displayName": "Marigold",
+        "canonical": "#ffb700",
+        "tonalRamp": [
+          "#130900",
+          "#332100",
+          "#583c00",
+          "#7f5a03",
+          "#a97803",
+          "#d59903",
+          "#ffbc34",
+          "#feecce"
+        ]
+      },
+      "cobalt": {
+        "role": "primary",
+        "displayName": "Cobalt",
+        "canonical": "#1e35e8",
+        "tonalRamp": [
+          "#020037",
+          "#08007a",
+          "#1401c6",
+          "#2340f2",
+          "#4974fe",
+          "#7ca1fe",
+          "#b1c8ff",
+          "#e7eeff"
+        ]
+      },
+      "vermilion": {
+        "role": "secondary",
+        "displayName": "Vermilion",
+        "canonical": "#ff5226",
+        "tonalRamp": [
+          "#200000",
+          "#490a00",
+          "#791900",
+          "#ae2900",
+          "#e63a00",
+          "#fe7655",
+          "#ffb4a1",
+          "#ffe9e3"
+        ]
+      },
+      "pink": {
+        "role": "secondary",
+        "displayName": "Pink",
+        "canonical": "#ff9cc4",
+        "tonalRamp": [
+          "#1f000d",
+          "#490028",
+          "#711b46",
+          "#963d65",
+          "#bc5f87",
+          "#e282aa",
+          "#ffadcd",
+          "#ffe7ef"
+        ]
+      },
+      "rose": {
+        "role": "tertiary",
+        "displayName": "Rose",
+        "canonical": "#ffc9dd",
+        "tonalRamp": [
+          "#16050c",
+          "#3d1527",
+          "#5d3244",
+          "#7f5163",
+          "#a37285",
+          "#c794a7",
+          "#edb8cc",
+          "#fee8ef"
+        ]
+      },
+      "cobalt-deep": {
+        "role": "tertiary",
+        "displayName": "Deep Cobalt",
+        "canonical": "#1424a8",
+        "tonalRamp": [
+          "#020037",
+          "#090079",
+          "#1628ac",
+          "#2e50d3",
+          "#4b75fb",
+          "#7da1fe",
+          "#b2c8ff",
+          "#e8eefe"
+        ]
+      },
+      "maroon-ink": {
         "role": "neutral",
-        "displayName": "Paper",
+        "displayName": "Maroon Ink",
+        "canonical": "#33060f",
+        "tonalRamp": [
+          "#190406",
+          "#41131a",
+          "#623136",
+          "#855055",
+          "#a97175",
+          "#ce9397",
+          "#f4b7bb",
+          "#fee9ea"
+        ]
+      },
+      "maroon-ink-lift": {
+        "role": "neutral",
+        "displayName": "Lifted Maroon",
+        "canonical": "#4b1020",
+        "tonalRamp": [
+          "#1b0207",
+          "#460b1c",
+          "#682b38",
+          "#8c4a57",
+          "#b06b77",
+          "#d68e99",
+          "#fcb1bd",
+          "#ffe8eb"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
         "canonical": "#ffffff",
         "tonalRamp": [
-          "oklch(15% 0.000 0)",
-          "oklch(27% 0.000 0)",
-          "oklch(38% 0.000 0)",
-          "oklch(50% 0.000 0)",
-          "oklch(61% 0.000 0)",
-          "oklch(73% 0.000 0)",
-          "oklch(84% 0.000 0)",
-          "oklch(95% 0.000 0)"
-        ]
-      },
-      "ink": {
-        "role": "neutral",
-        "displayName": "Ink",
-        "canonical": "#16191f",
-        "tonalRamp": [
-          "oklch(15% 0.006 264)",
-          "oklch(27% 0.010 264)",
-          "oklch(38% 0.013 264)",
-          "oklch(50% 0.013 264)",
-          "oklch(61% 0.011 264)",
-          "oklch(73% 0.008 264)",
-          "oklch(84% 0.005 264)",
-          "oklch(95% 0.002 264)"
-        ]
-      },
-      "soft": {
-        "role": "neutral",
-        "displayName": "Soft Slate",
-        "canonical": "#535966",
-        "tonalRamp": [
-          "oklch(15% 0.011 266)",
-          "oklch(27% 0.018 266)",
-          "oklch(38% 0.022 266)",
-          "oklch(50% 0.022 266)",
-          "oklch(61% 0.020 266)",
-          "oklch(73% 0.015 266)",
-          "oklch(84% 0.009 266)",
-          "oklch(95% 0.003 266)"
-        ]
-      },
-      "line": {
-        "role": "neutral",
-        "displayName": "Hairline",
-        "canonical": "#d9dde4",
-        "tonalRamp": [
-          "oklch(15% 0.005 262)",
-          "oklch(27% 0.008 262)",
-          "oklch(38% 0.010 262)",
-          "oklch(50% 0.010 262)",
-          "oklch(61% 0.009 262)",
-          "oklch(73% 0.007 262)",
-          "oklch(84% 0.004 262)",
-          "oklch(95% 0.002 262)"
-        ]
-      },
-      "control-line": {
-        "role": "neutral",
-        "displayName": "Control Line",
-        "canonical": "#858d9b",
-        "tonalRamp": [
-          "oklch(15% 0.009 261)",
-          "oklch(27% 0.015 261)",
-          "oklch(38% 0.019 261)",
-          "oklch(50% 0.019 261)",
-          "oklch(61% 0.017 261)",
-          "oklch(73% 0.012 261)",
-          "oklch(84% 0.008 261)",
-          "oklch(95% 0.003 261)"
-        ]
-      },
-      "field": {
-        "role": "neutral",
-        "displayName": "Portrait Field",
-        "canonical": "#dde3eb",
-        "tonalRamp": [
-          "oklch(15% 0.006 256)",
-          "oklch(27% 0.010 256)",
-          "oklch(38% 0.013 256)",
-          "oklch(50% 0.013 256)",
-          "oklch(61% 0.011 256)",
-          "oklch(73% 0.008 256)",
-          "oklch(84% 0.005 256)",
-          "oklch(95% 0.002 256)"
-        ]
-      },
-      "wash": {
-        "role": "neutral",
-        "displayName": "Wash",
-        "canonical": "#f3f5f8",
-        "tonalRamp": [
-          "oklch(15% 0.002 258)",
-          "oklch(27% 0.004 258)",
-          "oklch(38% 0.005 258)",
-          "oklch(50% 0.005 258)",
-          "oklch(61% 0.004 258)",
-          "oklch(73% 0.003 258)",
-          "oklch(84% 0.002 258)",
-          "oklch(95% 0.001 258)"
-        ]
-      },
-      "maroon": {
-        "role": "primary",
-        "displayName": "Blazer Maroon",
-        "canonical": "#7c1f2b",
-        "tonalRamp": [
-          "oklch(15% 0.063 18)",
-          "oklch(27% 0.101 18)",
-          "oklch(38% 0.127 18)",
-          "oklch(50% 0.127 18)",
-          "oklch(61% 0.114 18)",
-          "oklch(73% 0.082 18)",
-          "oklch(84% 0.051 18)",
-          "oklch(95% 0.019 18)"
-        ]
-      },
-      "maroon-deep": {
-        "role": "primary",
-        "displayName": "Pressed Maroon",
-        "canonical": "#5f1520",
-        "tonalRamp": [
-          "oklch(15% 0.053 17)",
-          "oklch(27% 0.084 17)",
-          "oklch(38% 0.105 17)",
-          "oklch(50% 0.105 17)",
-          "oklch(61% 0.095 17)",
-          "oklch(73% 0.069 17)",
-          "oklch(84% 0.042 17)",
-          "oklch(95% 0.016 17)"
-        ]
-      },
-      "on-maroon": {
-        "role": "neutral",
-        "displayName": "On Maroon",
-        "canonical": "#ffffff",
-        "tonalRamp": [
-          "oklch(15% 0.000 0)",
-          "oklch(27% 0.000 0)",
-          "oklch(38% 0.000 0)",
-          "oklch(50% 0.000 0)",
-          "oklch(61% 0.000 0)",
-          "oklch(73% 0.000 0)",
-          "oklch(84% 0.000 0)",
-          "oklch(95% 0.000 0)"
-        ]
-      },
-      "on-maroon-soft": {
-        "role": "neutral",
-        "displayName": "Blush",
-        "canonical": "#f0d3d6",
-        "tonalRamp": [
-          "oklch(15% 0.016 11)",
-          "oklch(27% 0.026 11)",
-          "oklch(38% 0.033 11)",
-          "oklch(50% 0.033 11)",
-          "oklch(61% 0.029 11)",
-          "oklch(73% 0.021 11)",
-          "oklch(84% 0.013 11)",
-          "oklch(95% 0.005 11)"
-        ]
-      },
-      "data-blue": {
-        "role": "data",
-        "displayName": "Survey Blue",
-        "canonical": "#2c6a94",
-        "tonalRamp": [
-          "oklch(15% 0.046 242)",
-          "oklch(27% 0.074 242)",
-          "oklch(38% 0.092 242)",
-          "oklch(50% 0.092 242)",
-          "oklch(61% 0.083 242)",
-          "oklch(73% 0.060 242)",
-          "oklch(84% 0.037 242)",
-          "oklch(95% 0.014 242)"
-        ]
-      },
-      "data-ochre": {
-        "role": "data",
-        "displayName": "Ochre",
-        "canonical": "#c07f12",
-        "tonalRamp": [
-          "oklch(15% 0.067 72)",
-          "oklch(27% 0.107 72)",
-          "oklch(38% 0.134 72)",
-          "oklch(50% 0.134 72)",
-          "oklch(61% 0.121 72)",
-          "oklch(73% 0.087 72)",
-          "oklch(84% 0.054 72)",
-          "oklch(95% 0.020 72)"
-        ]
-      },
-      "data-green": {
-        "role": "data",
-        "displayName": "Field Green",
-        "canonical": "#3b7a5c",
-        "tonalRamp": [
-          "oklch(15% 0.041 161)",
-          "oklch(27% 0.065 161)",
-          "oklch(38% 0.081 161)",
-          "oklch(50% 0.081 161)",
-          "oklch(61% 0.073 161)",
-          "oklch(73% 0.053 161)",
-          "oklch(84% 0.033 161)",
-          "oklch(95% 0.012 161)"
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
         ]
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "Hero claim."
+      "poster-name": {
+        "displayName": "Poster name",
+        "purpose": "The hero name only; decorative."
+      },
+      "closing": {
+        "displayName": "Closing",
+        "purpose": "Contact headline."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section headings."
+        "purpose": "Panel titles."
       },
-      "case-title": {
-        "displayName": "Case title",
-        "purpose": "Case study titles."
+      "claim": {
+        "displayName": "Claim",
+        "purpose": "The h1."
       },
-      "title": {
-        "displayName": "Title",
-        "purpose": "Jobs, builds and fact groups."
+      "row-title": {
+        "displayName": "Row title",
+        "purpose": "Project rows."
       },
-      "lead": {
-        "displayName": "Lead",
-        "purpose": "Hero introduction."
+      "sim-title": {
+        "displayName": "SIM title",
+        "purpose": "Product tiles."
+      },
+      "entry-title": {
+        "displayName": "Entry title",
+        "purpose": "Jobs and facts."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Prose."
+        "purpose": "Running text, at most 38rem wide."
       },
-      "caption": {
-        "displayName": "Caption",
-        "purpose": "Captions, status and technology names."
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Role and dates, below the headline."
       }
     },
     "shadows": [],
     "motion": [
       {
-        "name": "state",
-        "value": "0.2s",
-        "purpose": "Hover and selection color changes."
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "All movement."
       },
       {
-        "name": "ease",
-        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "K-Means points (0.45s) and centers (0.65s)."
+        "name": "colour-change",
+        "value": ".25s",
+        "purpose": "Hover and pressed colours; project rows use .3s."
+      },
+      {
+        "name": "tile-lift",
+        "value": ".5s",
+        "purpose": "SIM tile rise and row title widening."
+      },
+      {
+        "name": "card-flip",
+        "value": "1s",
+        "purpose": "Hero card turn."
+      },
+      {
+        "name": "rail-fill",
+        "value": "1.8s",
+        "purpose": "Release rail fill."
       }
     ],
     "breakpoints": [
       {
-        "name": "columns",
-        "value": "860px"
+        "name": "wide",
+        "value": "1000px"
       },
       {
-        "name": "compact",
+        "name": "phone",
         "value": "640px"
       },
       {
-        "name": "tiny",
+        "name": "small-phone",
         "value": "360px"
       }
     ]
@@ -277,104 +225,120 @@
     {
       "name": "Primary Button",
       "kind": "button",
-      "description": "The main action of a view.",
-      "html": "<button class=\"ds-btn\">Email me</button>",
-      "css": ".ds-btn{font-family:\"Schibsted Grotesk\",sans-serif;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:3.1rem;padding:.6rem 1.4rem;border-radius:6px;font-size:1.0625rem;line-height:1.6;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s,color .2s;border:1px solid #7c1f2b;background:#7c1f2b;color:#fff}.ds-btn:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}.ds-btn:active{transform:translateY(1px)}.ds-btn:hover{background:#5f1520;border-color:#5f1520}.ds-btn[disabled]{opacity:.55;cursor:default}",
+      "description": "Main action on light fields.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Email me</a>",
+      "css": ".ds-btn{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:3.3rem;padding:.6rem 1.5rem;border-radius:99px;border:2px solid var(--ink);background:var(--ink);color:#fff;font-family:Anybody,'Rethink Sans',sans-serif;font-size:1.0625rem;font-weight:800;font-stretch:108%;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}.ds-btn:hover{background:var(--cobalt);border-color:var(--cobalt)}.ds-btn:active{transform:scale(.97)}.ds-btn:focus-visible{outline:3px solid currentColor;outline-offset:4px}",
       "refersTo": "button-primary"
     },
     {
       "name": "Quiet Button",
       "kind": "button",
-      "description": "Secondary action beside a primary one.",
-      "html": "<button class=\"ds-quiet\">Download CV (PDF)</button>",
-      "css": ".ds-quiet{font-family:\"Schibsted Grotesk\",sans-serif;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:3.1rem;padding:.6rem 1.4rem;border-radius:6px;font-size:1.0625rem;line-height:1.6;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s,color .2s;border:1px solid #858d9b;background:none;color:#16191f}.ds-quiet:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}.ds-quiet:active{transform:translateY(1px)}.ds-quiet:hover{border-color:#16191f;background:#f3f5f8}",
+      "description": "Second action beside the primary.",
+      "html": "<a class=\"ds-btn-quiet\" href=\"#\">Download CV</a>",
+      "css": ".ds-btn-quiet{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:3.3rem;padding:.6rem 1.5rem;border-radius:99px;border:2px solid var(--ink);background:none;color:var(--ink);font-family:Anybody,'Rethink Sans',sans-serif;font-size:1.0625rem;font-weight:800;font-stretch:108%;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}.ds-btn-quiet:hover{background:var(--ink);color:var(--gold)}.ds-btn-quiet:active{transform:scale(.97)}.ds-btn-quiet:focus-visible{outline:3px solid currentColor;outline-offset:4px}",
       "refersTo": "button-quiet"
     },
     {
-      "name": "Segment Buttons",
-      "kind": "custom",
-      "description": "Choose one small value inside a figure.",
-      "html": "<div class=\"ds-seg\" role=\"group\" aria-label=\"Segments\"><button aria-pressed=\"false\">2</button><button aria-pressed=\"false\">3</button><button aria-pressed=\"true\">4</button></div>",
-      "css": ".ds-seg{display:flex;gap:.35rem}.ds-seg button{font-family:\"Schibsted Grotesk\",sans-serif;font-size:1.0625rem;font-weight:600;width:2.75rem;height:2.75rem;border:1px solid #858d9b;background:#fff;color:#16191f;border-radius:6px;cursor:pointer;transition:background .2s,color .2s}.ds-seg button:hover{border-color:#16191f}.ds-seg button[aria-pressed=true]{background:#16191f;color:#fff;border-color:#16191f}.ds-seg button:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}",
-      "refersTo": "segment"
+      "name": "Button on Maroon",
+      "kind": "button",
+      "description": "Action inside a maroon figure.",
+      "html": "<button class=\"ds-btn-gold\">Run K-Means</button>",
+      "css": ".ds-btn-gold{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:2.8rem;padding:.3rem 1.25rem;border-radius:99px;border:2px solid var(--gold);background:var(--gold);color:var(--ink);font-family:Anybody,'Rethink Sans',sans-serif;font-size:1.0625rem;font-weight:800;font-stretch:108%;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}.ds-btn-gold:hover{background:#fff;border-color:#fff}.ds-btn-gold:active{transform:scale(.97)}.ds-btn-gold:focus-visible{outline:3px solid currentColor;outline-offset:4px}"
     },
     {
-      "name": "Language Switch",
-      "kind": "custom",
-      "description": "Joined EN/ID toggle in the header.",
-      "html": "<div class=\"ds-lang\" role=\"group\" aria-label=\"Language\"><button aria-pressed=\"true\">EN</button><button aria-pressed=\"false\">ID</button></div>",
-      "css": ".ds-lang{display:inline-flex;border:1px solid #d9dde4;border-radius:6px;overflow:hidden}.ds-lang button{font-family:\"Schibsted Grotesk\",sans-serif;border:0;background:none;min-width:2.75rem;min-height:2.75rem;font-size:.9rem;font-weight:600;color:#535966;cursor:pointer;transition:background .2s,color .2s}.ds-lang button:hover{background:#f3f5f8}.ds-lang button[aria-pressed=true]{background:#16191f;color:#fff}.ds-lang button:focus-visible{outline:3px solid #2c6a94;outline-offset:-4px}"
-    },
-    {
-      "name": "Navigation",
+      "name": "Navigation Pill",
       "kind": "nav",
-      "description": "Section links in the sticky white bar.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#\">Work</a><a href=\"#\">Code</a><a href=\"#\">Experience</a></nav>",
-      "css": ".ds-nav{font-family:\"Schibsted Grotesk\",sans-serif;display:flex;gap:.25rem;background:#fff;border-bottom:1px solid #d9dde4;padding:.5rem}.ds-nav a{color:#535966;text-decoration:none;padding:.65rem .75rem;border-radius:6px;transition:color .2s,background .2s}.ds-nav a:hover{color:#16191f;background:#f3f5f8}.ds-nav a:focus-visible{outline:3px solid #2c6a94;outline-offset:3px}"
+      "description": "Floating section navigation; fixed on the page, shown in flow here.",
+      "html": "<nav class=\"ds-pill\"><a class=\"ds-pill-a\" href=\"#\" aria-current=\"true\">Work</a><a class=\"ds-pill-a\" href=\"#\">Code</a><a class=\"ds-pill-a\" href=\"#\">Contact</a></nav>",
+      "css": ".ds-pill{display:inline-flex;background:var(--ink);color:#fff;border-radius:99px;padding:.3rem;font:650 1.0625rem/1.55 'Rethink Sans',sans-serif}.ds-pill-a{color:inherit;padding:.6rem 1.05rem;border-radius:99px;text-decoration:none;transition:background .25s,color .25s}.ds-pill-a:hover,.ds-pill-a[aria-current],.ds-pill-a:active{background:var(--gold);color:var(--ink)}.ds-pill-a:focus-visible{outline:3px solid currentColor;outline-offset:4px}",
+      "refersTo": "nav-pill"
     },
     {
-      "name": "Hairline Rows",
-      "kind": "custom",
-      "description": "Comparable items as ruled rows.",
-      "html": "<dl class=\"ds-rows\"><div><dt>AI Travel Assistant</dt><dd>Requirement to RFS, including technical validation and UAT/FUT.</dd></div><div><dt>ChatGPT bundles</dt><dd>Bundled packages, requirement to RFS.</dd></div></dl>",
-      "css": ".ds-rows{font-family:\"Schibsted Grotesk\",sans-serif;line-height:1.6;color:#16191f;margin:0;border-top:1px solid #d9dde4}.ds-rows div{display:grid;grid-template-columns:1fr 2fr;gap:1.5rem;padding:1.05rem 0;border-bottom:1px solid #d9dde4}.ds-rows dt{font-weight:650}.ds-rows dd{margin:0;color:#535966}"
+      "name": "Segment Control",
+      "kind": "chip",
+      "description": "Small exclusive choice on maroon.",
+      "html": "<div class=\"ds-seg\"><button class=\"ds-seg-b\" aria-pressed=\"false\">2</button><button class=\"ds-seg-b\" aria-pressed=\"false\">3</button><button class=\"ds-seg-b\" aria-pressed=\"true\">4</button></div>",
+      "css": ".ds-seg{display:inline-flex;gap:.4rem;padding:1rem;background:var(--ink);color:var(--rose)}.ds-seg-b{width:2.8rem;height:2.8rem;border:2px solid var(--pink);background:none;color:inherit;border-radius:50%;font:750 1.0625rem/1 'Rethink Sans',sans-serif;cursor:pointer;transition:background .25s,color .25s}.ds-seg-b:hover,.ds-seg-b:active{background:var(--ink-2)}.ds-seg-b[aria-pressed=true]{background:var(--pink);color:var(--ink)}.ds-seg-b:focus-visible{outline:3px solid currentColor;outline-offset:4px}",
+      "refersTo": "segment-pressed"
     },
     {
-      "name": "Figure Panel",
+      "name": "SIM Tile",
       "kind": "card",
-      "description": "Holds one evidence chart and its source caption.",
-      "html": "<figure class=\"ds-fig\"><svg viewBox=\"0 0 300 130\" role=\"img\" aria-label=\"Sentiment accuracy, training and validation\"><path d=\"M10 110H290\" stroke=\"#cbd1da\"/><polyline points=\"10,104 41,66 72,56 103,48 134,42 166,40 197,35 228,34 259,33 290,31\" fill=\"none\" stroke=\"#7c1f2b\" stroke-width=\"3\"/><polyline points=\"10,73 41,66 72,61 103,56 134,55 166,51 197,51 228,52 259,54 290,50\" fill=\"none\" stroke=\"#2c6a94\" stroke-width=\"3\"/><text x=\"290\" y=\"20\" text-anchor=\"end\" fill=\"#7c1f2b\">Training 98.4%</text><text x=\"290\" y=\"74\" text-anchor=\"end\" fill=\"#2c6a94\">Validation 93.1%</text></svg><figcaption>Sentiment accuracy per epoch, from the training log in the repository.</figcaption></figure>",
-      "css": ".ds-fig{font-family:\"Schibsted Grotesk\",sans-serif;margin:0;background:#f3f5f8;border-radius:6px;padding:1.25rem}.ds-fig svg{display:block;width:100%}.ds-fig text{font-weight:650;font-size:13px}.ds-fig figcaption{color:#535966;font-size:.95rem;line-height:1.45;margin-top:.9rem}",
-      "refersTo": "figure-panel"
+      "description": "A shipped product; colour varies per tile.",
+      "html": "<article class=\"ds-sim\"><svg class=\"ds-chip\" viewBox=\"0 0 88 72\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"84\" height=\"68\" rx=\"12\" fill=\"#ffd45c\" stroke=\"#8a5200\" stroke-width=\"3\"/><path d=\"M2 26h24M2 46h24M62 26h24M62 46h24M32 2v14l-6 10v20l6 10v14M56 2v14l6 10v20l-6 10v14\" fill=\"none\" stroke=\"#8a5200\" stroke-width=\"3\"/></svg><h3 class=\"ds-sim-t\">AI Travel Assistant</h3><p class=\"ds-sim-p\">Requirement to RFS, including technical validation and UAT/FUT.</p></article>",
+      "css": ".ds-sim{box-sizing:border-box;width:16rem;min-height:16.5rem;padding:1.3rem 1.3rem 1.4rem;display:flex;flex-direction:column;background:var(--gold);color:var(--ink);border-radius:1.1rem;clip-path:polygon(0 0,calc(100% - 3.2rem) 0,100% 3.2rem,100% 100%,0 100%);transition:transform .5s var(--ease)}.ds-sim:hover{transform:translateY(-.6rem)}.ds-chip{width:3.6rem;height:2.95rem;margin-bottom:auto}.ds-sim-t{font-family:Anybody,'Rethink Sans',sans-serif;font-size:clamp(1.3rem,1.75vw,1.75rem);font-weight:850;line-height:1.02;letter-spacing:-.02em;margin:1.4rem 0 0}.ds-sim-p{font:500 1rem/1.42 'Rethink Sans',sans-serif;margin:.55rem 0 0}",
+      "refersTo": "sim-tile"
     },
     {
-      "name": "Release Track",
+      "name": "Release Rail",
       "kind": "custom",
-      "description": "An ordered process; only the final stage is filled.",
-      "html": "<ol class=\"ds-track\"><li>Requirement</li><li>BID</li><li>UAT / FUT</li><li>RFS</li></ol>",
-      "css": ".ds-track{font-family:\"Schibsted Grotesk\",sans-serif;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);color:#16191f}.ds-track li{position:relative;padding:1.7rem .75rem 0 0;font-weight:600;line-height:1.3}.ds-track li::before{content:\"\";position:absolute;top:.44rem;left:0;right:0;height:2px;background:#7c1f2b}.ds-track li:last-child::before{display:none}.ds-track li::after{content:\"\";box-sizing:border-box;position:absolute;top:0;left:0;width:1rem;height:1rem;border-radius:50%;background:#fff;border:2px solid #7c1f2b}.ds-track li:last-child::after{background:#7c1f2b}"
+      "description": "Ordered process stages on cobalt.",
+      "html": "<ol class=\"ds-rail\"><li class=\"ds-rail-i\">Requirement</li><li class=\"ds-rail-i\">UAT / FUT</li><li class=\"ds-rail-i\">RFS</li></ol>",
+      "css": ".ds-rail{list-style:none;margin:0;padding:1.5rem;display:grid;grid-template-columns:repeat(3,1fr);background:var(--cobalt);color:#fff;font:700 1.0625rem/1.25 'Rethink Sans',sans-serif}.ds-rail-i{position:relative;padding-top:2.1rem}.ds-rail-i::before{content:'';position:absolute;z-index:1;top:0;left:0;box-sizing:border-box;width:1.45rem;height:1.45rem;border-radius:50%;background:var(--gold);border:.3rem solid var(--cobalt)}.ds-rail-i:not(:last-child)::after{content:'';position:absolute;top:.55rem;left:0;width:100%;height:.35rem;background:var(--gold)}"
+    },
+    {
+      "name": "Project Row",
+      "kind": "custom",
+      "description": "A linked project in the builds list.",
+      "html": "<div class=\"ds-row\"><h3 class=\"ds-row-t\"><a class=\"ds-row-a\" href=\"#\">Voice AI Chatbot</a></h3><span>React, Node.js, Gemini</span></div>",
+      "css": ".ds-row{position:relative;display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;padding:1rem 1.1rem;border-block:2px solid var(--ink);background:var(--gold);color:var(--ink);font:700 1.0625rem/1.55 'Rethink Sans',sans-serif;transition:background .3s,color .3s}.ds-row-t{margin:0;font-family:Anybody,'Rethink Sans',sans-serif;font-size:clamp(1.55rem,3vw,2.9rem);font-weight:850;font-stretch:100%;line-height:1.05;letter-spacing:-.03em;transition:font-stretch .5s var(--ease)}.ds-row-a{color:inherit;text-decoration:none}.ds-row-a::after{content:'';position:absolute;inset:0}.ds-row:hover,.ds-row:focus-within,.ds-row:active{background:var(--ink);color:var(--gold)}.ds-row:hover .ds-row-t{font-stretch:125%}.ds-row-a:focus-visible{outline:3px solid currentColor;outline-offset:4px}"
     }
   ],
   "narrative": {
-    "northStar": "The Straight Case File",
-    "overview": "The site takes the familiar shape of a product-manager portfolio, by the user's choice, and earns attention through what each case holds: a release track, a runnable K-Means plot, a training curve, real app screens. The page stays white and quiet so the evidence is the most detailed thing on it.\n\nOne maroon, taken from the blazer in the portrait, marks what can be acted on and what is Fadhlil's own thread through the work. Everything else is ink, cool grey and hairlines.",
+    "northStar": "The SIM Starter Pack",
+    "overview": "The portfolio of a telco product person is built from the telco product itself. Every section is a full field of saturated colour, cut at one corner like a SIM and slid over the one before it. The gold contact chip marks the things that are products.\n\nThe page is loud in colour and letter width and plain in everything else. Type is either enormous or simply readable, surfaces are flat, and text stays in one dark maroon or in white. It refuses the white template page.",
     "keyCharacteristics": [
-      "White page, cool grey-blue fields, one maroon.",
-      "One variable sans at every level.",
-      "Hairline rows instead of cards.",
-      "Flat surfaces with 6px corners.",
-      "Evidence figures drawn in the site's own colors and type."
+      "Full-bleed fields of marigold, cobalt, pink, maroon, vermilion and rose.",
+      "One clipped corner, repeated from full panels down to list bullets.",
+      "Anybody at heavy weight and wide width, Rethink Sans for reading.",
+      "Flat surfaces; depth comes from overlap and real 3D on the hero card.",
+      "Movement you can cause: tilt, flip, widening letters, a runnable K-Means plot."
     ],
     "rules": [
       {
-        "name": "The One Blazer Rule",
-        "body": "Maroon is the only brand accent. Blue, ochre and green belong to data; blue alone also serves focus.",
+        "name": "The Drenched Field Rule",
+        "body": "Each section owns one full-bleed colour, and neighbouring sections never share it.",
         "section": "colors"
       },
       {
-        "name": "The Ink Selects Rule",
-        "body": "A selected toggle fills with ink, never maroon, so state and action stay distinct.",
+        "name": "The One Ink Rule",
+        "body": "Text is Maroon Ink on marigold, pink, rose and vermilion. White is for cobalt and maroon only; on vermilion it reaches just 3.2:1.",
         "section": "colors"
+      },
+      {
+        "name": "The Width Is The Voice Rule",
+        "body": "Emphasise with Anybody's width axis before adding another weight, size or face.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Shadow Rule",
+        "body": "Separate layers by overlap, colour or the SIM cut, never by a drop shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Cut Corner Rule",
+        "body": "Cut one corner, always top-right as seen from the front. Do not cut others or use it on controls.",
+        "section": "shapes"
       }
     ],
     "dos": [
-      "Do give a case real evidence: a chart from logged data, a working method or actual app screens.",
-      "Do label synthetic data as synthetic beside the figure.",
-      "Do write every visible string, alt text and chart label in English and Indonesian.",
-      "Do keep every button at least 2.75rem tall.",
-      "Do use hairline rows for lists of comparable items."
+      "Do give each new section its own full-bleed field and the notch cut (clamp(2.75rem, 7vw, 7rem)).",
+      "Do keep text Maroon Ink (#33060f) on light fields and white on cobalt.",
+      "Do reserve the gold chip for the hero card and shipped telco products.",
+      "Do keep touch targets at least 2.8rem and pair every pointer effect with a plain control or a still state.",
+      "Do allow for Indonesian copy in every layout; it often runs longer than English."
     ],
     "donts": [
-      "Don't use stock thumbnails or device mockups as if they were project screenshots.",
-      "Don't show skills as percentages or bars.",
-      "Don't add shadows; separate surfaces with wash, field or a hairline.",
-      "Don't use ochre or green outside data.",
-      "Don't set ochre (#c07f12) as text; it reaches only about 3:1 on wash."
+      "Don't use white (#ffffff) as a page or section field.",
+      "Don't add drop shadows, gradients or translucent panels.",
+      "Don't set white text on Vermilion (#ff5226), or small text in marigold on cobalt (4.4:1).",
+      "Don't use vermilion on marigold for anything that must be read; at 1.9:1 it is for the decorative name only.",
+      "Don't introduce a third typeface."
     ]
   },
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "7cc6c36b71f51acf205c3e367e281a448be775608c5a50591014e98df28c4461"
+    "digest": "19f7717ca29ec4104cbd04821899e49bfb3a6d0ac14f54a7543b575f56a14efb"
   }
 }

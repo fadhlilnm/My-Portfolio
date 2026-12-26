@@ -15,4 +15,4 @@ python3 -m http.server 8080
 - **Accuracy chart:** the values in `script.js` come from `ta.py` in the `Sentiment-Analysis-BERT-BiLSTM` repository.
 - **K-Means demo:** runs on synthetic points, not survey data.
 
-The font is Schibsted Grotesk (SIL OFL, see `assets/fonts/OFL.txt`).
+Fonts are Anybody and Rethink Sans (SIL OFL, licences in `assets/fonts`).
